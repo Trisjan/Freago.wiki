@@ -1,7 +1,17 @@
-# Form (Progressively Enhanced)
+
+
+
+
+
+
+
+## Wat voor deployement zal er gebruikt worden?
+Ik heb gekozen
+
+## Form (Progressively Enhanced)
 Ik heb een form gebouwd die progressive enhanced is om zo de belangen van de eindgebruiker te bewaren.
 
-## Client side code
+### Client side code
 Ik heb een simpele HTML form gemaakt op de client side en daar een aantal extra functies aan toegevoegd zodat de gebruiker beter snapt wat er gebeurt in het proces. De volgende code heb ik gebruikt op de client side:
 ```svelte
 <script>
@@ -154,7 +164,7 @@ Aan het einde van de form heb ik nog een button die wat speciaals doet als javas
 ```
 
 
-## Server side code
+### Server side code
 
 En voor het afhandelen van de form en opsturen heb ik de volgende code (server side). Het afhandelen van de form op de server zorgt ervoor dat deze request altijd door zal komen (mits de eindgebruiker een redelijke internetverbinding heeft). Het afhandelen van een form is voornamelijk javascript en wanneer de javascript uit staat bij de eindgebruiker zou deze eigenlijk niet werken als dit clientside afgehandeld zou worden. Nu zullen de verzoeken altijd afgehandeld worden ondanks de situatie van de eindgebruiker.
 
@@ -198,3 +208,22 @@ export const actions = {
 };
 ```
 
+## Accessability
+Ik heb de volgende materie toegepast voor accessability
+
+### Focus state
+Om een duidelijke focus state te maken heb ik een extra dikke rode outline gebruikt zodat de gebruiker duidelijk ziet waar hij/zij is op de pagina. Hieronder is een voorbeeld te zien:
+
+```css
+.grid > :global(a):focus {
+	outline: 0.5rem solid #ff0000;
+}
+```
+
+### Inline image sizing
+Door inline in de image de height en width mee te geven zal de browser die exacte ruimte reserveren voor dat de content ingeladen wordt. Dit houdt in dat er geen sprake zal zijn van layout shifting en dat zal de performance ook weer verbeteren.
+```svelte
+<PrismicLink field={navigation.data.home_link} class="text-xl font-semibold tracking-tight">
+	<PrismicImage field={navigation.data.logo} width="200px" height="100%" />
+</PrismicLink>
+```
