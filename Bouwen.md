@@ -87,28 +87,28 @@ De volgende code is mijn form met wat extra's om deze progressive te enhancen.
 	<PrismicRichText field={slice.primary.title} />
 	<PrismicRichText field={slice.primary.description} />
 	{#if formFeedback}
-		<div class="popup">
-			<div class="popup-content">
+		<section class="popup">
+			<article class="popup-content">
 				<p>{formFeedback}</p>
 				<button on:click={closePopup}>Sluiten</button>
-			</div>
-		</div>
+			</article>
+		</section>
 	{/if}
-	<form method="POST" action="/" on:submit|preventDefault={handleSubmit} use:enhance>
+	<form method="POST" action="/" on:submit={handleSubmit} use:enhance>
 		<input type="hidden" name="access_key" value="4d59ea0f-13b8-4119-b6b8-b5cb5c38e663">
-		<div class="group">
+		<section class="group">
 			<label for="email">Email</label>
 			<input required type="email" id="email" name="email" />
-		</div>
-		<div class="group">
+		</section>
+		<section class="group">
 			<label for="message">Message</label>
-			<textarea name="message" id="message" minlength="1" maxlength="1000" />
-		</div>
-		<div class="group">
+			<input required type="text" name="message" id="message" minlength="4" maxlength="500" />
+		</section>
+		<section class="group">
 			<button class:submitted class:loading disabled={submitted}>
-				{$page.form?.success ? 'Thank you ✨' : loading ? 'Loading' : 'Submit'}
+				{loading ? 'Loading' : 'Submit'}
 			</button>
-		</div>
+		</section>
 	</form>
 </section>
 ```
@@ -121,32 +121,32 @@ In de volgende code maak ik gebruik van prismic components en zet ik daar de dat
 Daarna heb ik een if statement die een pop up laat zien als die true is. Dus wanneer formFeedback geen lege string is, wordt deze popup vertoond met de inhoud van de formFeedback variabele. In deze popup is er een button die de functie closePopup uitvoert wanneer je erop klikt. Deze functie hebben we eerder vormgegeven in onze clientside javascript. Het leegt de formFeedback en dat zorgt ervoor dat de popup verdwijnt omdat de string leeg is.
 ```svelte
 	{#if formFeedback}
-		<div class="popup">
-			<div class="popup-content">
+		<section class="popup">
+			<article class="popup-content">
 				<p>{formFeedback}</p>
 				<button on:click={closePopup}>Sluiten</button>
-			</div>
-		</div>	
+			</article>
+		</section>
 	{/if}
 ```
 In de volgende code heb ik een form met de method "post" en een functie die uitgevoerd wordt wanneer de form gesubmit wordt en maak ik gebruik van de "use:enhance" feature van sveltekit. De method post geeft aan dat de form data opstuurt. De on:submit zorgt ervoor dat een functie wordt getriggerd op het moment dat de form wordt ingedient door de eindgebruiker. Daarmee kunnen we dus bepaalde dingen uitvoeren zoals het vertonen van feedback aan de gebruiker, dat is dan ook de reden waarom ik het gebruik in deze instantie. Daarna wordt er aan het einde een "use:enhance" gebruikt om de form te enhancen. Wat de "use:enhance" property doet, is dat het ervoor zorgt dat de formdata opgestuurd wordt zonder dat het een pagina reload nodig heeft en maakt het ook nog eens de form leeg.
 
 ```svelte
-<form method="POST" action="/" on:submit={handleSubmit} use:enhance>
+	<form method="POST" action="/" on:submit={handleSubmit} use:enhance>
 		<input type="hidden" name="access_key" value="4d59ea0f-13b8-4119-b6b8-b5cb5c38e663">
-		<div class="group">
+		<section class="group">
 			<label for="email">Email</label>
 			<input required type="email" id="email" name="email" />
-		</div>
-		<div class="group">
+		</section>
+		<section class="group">
 			<label for="message">Message</label>
-			<textarea name="message" id="message" minlength="1" maxlength="1000" />
-		</div>
-		<div class="group">
+			<input required type="text" name="message" id="message" minlength="4" maxlength="500" />
+		</section>
+		<section class="group">
 			<button class:submitted class:loading disabled={submitted}>
-				{$page.form?.success ? 'Thank you ✨' : loading ? 'Loading' : 'Submit'}
+				{loading ? 'Loading' : 'Submit'}
 			</button>
-		</div>
+		</section>
 	</form>
 ```
 Ik maak gebruik van een plugin die ervoor zorgt dat ik de inhoud van forms kan sturen naar mijn eigen mail. Hiervoor heb ik een token nodig om dit mogelijk te maken.
@@ -238,4 +238,18 @@ Ik heb gebruik gemaakt van de view transition api. De view transition API zorgt 
 		animation: none !important;
 	}
 }
+```
+
+### Form (html css) validation
+Op mijn website heb ik een form gemaakt. Deze heb ik progressively enhanced en daar vertel ik ook over [een stukje terug op de pagina](https://github.com/Trisjan/Freago/wiki/Bouwen/_edit#form-progressively-enhanced). Wat ik als eerst heb gedaan om de form client side accessible te maken is door de form te laten valideren met html en css elementen/properties. Ik zorg ervoor dat de velden die verplicht zijn een `required` property mee te geven in het html element. Daarnaast geef ik de html elementen een `type` mee zodat het element weet wat er in de `input` moet komen. Daarnaast geef ik het bij de input veld met de `type=text" een minimum lengte en een maximum lengte zodat gebruikers geen lege forms opsturen en ze ook niet een te lange bericht versturen. Daarnaast heb ik gebruik gemaakt van de `:valid` css property op de inputs. De inputs heeft nu een aantal vereisten waaraan het moet voldoen en op basis daarvan kan herkend worden of de input "valid" is. Als deze valid is kan ik een styling meegeven. Dit heb ik als volgt gedaan:
+```css
+	#email:invalid,
+	#message:invalid {
+		outline: #ff0000 solid 2px;
+	}
+
+	#email:valid,
+	#message:valid {
+		outline: #00ff15 solid 2px;
+	}
 ```
