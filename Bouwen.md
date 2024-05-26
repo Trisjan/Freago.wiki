@@ -227,3 +227,15 @@ Door inline in de image de height en width mee te geven zal de browser die exact
 	<PrismicImage field={navigation.data.logo} width="200px" height="100%" />
 </PrismicLink>
 ```
+
+### View transition API feature detection
+Ik heb gebruik gemaakt van de view transition api. De view transition API zorgt ervoor dat je een smooth transition hebt van pagina naar pagina. Omdat een transition een beweging is, kan dit voor wat ongemak zorgen bij mensen die heel gevoelig zijn bij zulke bewegingen op het scherm. Wat ik hiervoor heb bedacht als oplossing is het gebruik van een feature detection. De feature detection merkt op of de gebruiker gebruikt maakt van de setting "reduced motion". Als de gebruiker deze aan heeft staan worden de view transitions gedeactiveerd.
+```svelte
+@media (prefers-reduced-motion) {
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
+}
+```
