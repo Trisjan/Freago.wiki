@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 ## Wat voor deployement zal er gebruikt worden?
 Ik heb gekozen
 
@@ -252,4 +245,43 @@ Op mijn website heb ik een form gemaakt. Deze heb ik progressively enhanced en d
 	#message:valid {
 		outline: #00ff15 solid 2px;
 	}
+```
+
+### Fonts lokaal
+Voor de performance heb ik de fonts gedownload en lokaal staan in een directory. Door de fonts te downloaden en lokaal te laten draaien scheelt dit de website tijd bij het moeten ophalen wanneer je deze importeert vanaf het internet. De fonts heb ik als volgt geimplementeerd in de code:
+```svelte
+:root {
+    --primary-font-family: "Poppins", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--primary-font-family);
+}
+
+@font-face {
+    font-family: "Poppins-Black";
+    src: local("Poppins Black"), local("Poppins-Black"), 
+        url("/fonts/static/fonts/Poppins-Black.ttf");
+}
+
+@font-face {
+    font-family: "Poppins-Regular";
+    src: local("Poppins Regular"), local("Poppins-Regular"), 
+        url("/fonts/static/fonts/Poppins-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Poppins-Medium";
+    src: local("Poppins Medium"), local("Poppins-Medium"), 
+        url("/fonts/static/fonts/Poppins-Medium.ttf");
+}
+
+@font-face {
+    font-family: "Poppins-Bold";
+    src: local("Poppins Bold"), local("Poppins-Bold"), 
+        url("/fonts/static/fonts/Poppins-Bold.ttf");
+}
 ```
