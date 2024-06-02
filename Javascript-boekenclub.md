@@ -9,6 +9,8 @@ Joost gaf vandaag een presentatie over het progressief verbeteren van formuliere
 Ik heb vandaag David benaderd om deel te worden van de boekenclub. Blijkbaar ben ik de eerste die zich heeft aangesloten. We hebben afgesproken om elke week een meeting te houden waarin we samen door het boek gaan en bespreken wat we de week ervoor hebben geleerd.
 
 ## Week 1
+Ik was er zelf niet bij omdat ik niet ziek was maar heb aantekeningen van [marco](https://www.github.com/kosterm14) gekregen. Ik heb deze bestudeerd en heb er het volgende van begrepen.
+
 ### 23/05
 Vandaag was de eerste clubmeeting! Samen met David en nieuwe leden Badr, Rayan en Danique bespraken we het boek. Kyle Simpson legt in de eerste hoofdstukken uit wat Javascript precies is en behandelt de basis. We lazen gezamenlijk de hoofdstukken door en leerden veel.
 
@@ -49,8 +51,7 @@ testFunctie(); // text
 function testFunctie() {
     console.log("text");
 }
-```
-
+``` 
 ## Week 2
 ### 30/05
 Vandaag was de tweede Javascript clubmeeting. De nieuwe leden Ivar, Trisjan en Duneya deden ook mee. We vervolgden waar we vorige week gebleven waren. Deze week was technischer en moeilijker te begrijpen, maar dankzij de constante hulp en uitleg van elkaar, kwamen we erdoorheen.
