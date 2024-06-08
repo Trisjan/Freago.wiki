@@ -285,3 +285,26 @@ Voor de performance heb ik de fonts gedownload en lokaal staan in een directory.
         url("/fonts/static/fonts/Poppins-Bold.ttf");
 }
 ```
+
+## Live preview CMS
+Met prismic heb je de optie om tijdens het maken van een page een live preview te zien. Dit is handig voor een content manager wanneer hij/zij een nieuwe page wilt maken en zien hoe deze eruit ziet voordat deze live gaat. Deze heb ik ingesteld door de volgende stappen te ondernemen:
+
+### 1. Tutorial volgen van prismic
+Prismic biedt een tutorial aan om de live preview aan te zetten. Deze heb ik gevolgd om te zien hoe dit werkt.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/2f89f4a1-ed8c-4e7b-b307-1a675ea30adf)
+
+### 2. Vercel deployement
+Om gebruik te mogen maken van de live preview moet je de website eerst live hebben staan. Ik maak gebruik van vercel dus ik deploy mijn repository op vercel voor een live URL.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/0f12fc81-870e-480c-8a6a-d8bd97ce3323)
+
+### 3. Link kopiëren
+Daarna kopieer ik de link met "/slice-simulator" in de slug. Deze exacte slug is nodig om de live preview mogelijk te maken in prismic. De normale url support hij niet.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/66ae8074-6e4d-4829-abce-9865266297fe)
+
+### 4. Link zetten in prismic
+Door de link in prismic te zetten voor de live preview kunnen we nu zien hoe de website eruit ziet als we te werk gaan in het CMS!
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/28712773-4831-4664-b8ac-bf1452f461a0)
