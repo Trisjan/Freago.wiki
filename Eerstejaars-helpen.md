@@ -45,3 +45,6 @@ Ik heb dus vanuit zijn laptop lokaal een nieuwe branch aangemaakt met de changes
 
 ### Copy paste werk (de lelijke manier)
 Uiteindelijk heb ik de lelijkste manier gekozen om hem uit de brand te helpen met het probleem. Ik deed een checkout naar de commit met de code die hij wou, vervolgens kopieerde ik alle files van de repo naar zijn bureaublad. Vervolgens ging ik terug naar de nieuwste versie van de main. Ik sleepte alle bestanden zijn directory in en heb dit toen gepusht naar github. Dit werkte en hij had alle code terug.
+
+## Uitleggen van een goede pull request maken
+Ik heb samen met hun gezeten om uit te leggen hoe je een goede pull request kan maken. Ik liet hun de "merge into" functie zien op github desktop en hoe deze werkt. Daarna heb ik hun uitgelegd dat het dus ook van belang is dat je branch de changes van de main ook mee krijgt zodat je geen oude code merged wanneer je een pull request maakt.
