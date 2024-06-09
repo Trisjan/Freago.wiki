@@ -194,3 +194,5 @@ Maroussia had de volgende punten als feedback op de detailpagina van Sanne:
 - Maak duidelijk op welke dagen de walk beschikbaar zijn als je als gebruiker van plan bent om de walk te boeken.
 - Maak duidelijk welke tijden de walk gehouden wordt zodat de gebruiker makkelijker kan zien welke tijden ze kunnen boeken.
 - Icons aanpassen bij de titels in Figma.
+
+Naast dat we onze designs hebben gepresenteerd hebben we verteld aan Maroussia dat we niet op schema lopen. We vertelde dat dit dus problemen kan veroorzaken in de toekomst ivm het gebrek aan tijd voor taken. Trisjan heeft verteld dat hij eigenlijk ook te werk zou gaan met de About page, maar dat de mogelijkheid groot is dat we deze pagina laten vallen omdat we uitgerekend met de uren niet meer uitkomen.
