@@ -1,5 +1,5 @@
 ## Wat voor deployement zal er gebruikt worden?
-Ik heb gekozen
+Ik heb gekozen voor Vercel.
 
 ## Form (Progressively Enhanced)
 Ik heb een form gebouwd die progressive enhanced is om zo de belangen van de eindgebruiker te bewaren.
@@ -199,6 +199,13 @@ export const actions = {
 		};
 	}
 };
+```
+
+## Popover API
+Tijdens CSS day heb ik geleerd over de Popover API. Dit is soort modal die opent doormiddel van een knop. Toen ik dit zag wist ik dat deze perfect zou zijn voor de filter op mobile. Dit is een manier van "progressive disclosure", dat is een term die ik heb geleerd bij CMD. Ik heb de Popover API als volgt gebruikt:
+
+```svelte
+
 ```
 
 ## Accessability
