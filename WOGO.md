@@ -45,6 +45,7 @@ Na de feedback sessie met Berat heb ik mijn hifi versie nog een keer aangepast e
 
 ## Bouwfase
 ### Filter
+Bij het maken van de filter heb ik eerst zelf onderzoek gedaan. Ik heb het toen eerst zelf geprobeerd. Ik leerde dat bij het serverside filteren je gebruik moet maken van je url en params. Dit heb ik een tijdje geprobeerd maar ik kwam er niet uit. Een mede student genaamd Badr heeft dit ook gedaan voor zijn project, ik heb bij hem nagevraagd voor uitleg. Hij liet me zijn code zien en vertelde hoe het werkt. Na zijn uitleg snapte ik het wat beter, toen heb ik zijn code nogmaals bestudeerd en deze weten om te bouwen om het voor mijn leertaak te kunnen gebruiken.
 
 ### Dynamische data
 Ik heb op mijn pagina een 2 componenten gebruikt waarvan ik één component zelf heb gebouwd. Deze componenten zijn ook dynamisch dus daar moet je data aan meegeven. Dat heb ik op de volgende manier gedaan.
