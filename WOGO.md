@@ -117,7 +117,7 @@ De filter component (die ik heb gemaakt) ziet er als volgt uit. Ik exporteer de 
 </section>
 ```
 
-### Contentful
+### Contentful (eventuele knelpunt)
 Contentful was voor mij nieuw en ik moest hier dus nog even mee inkomen. Met behulp van Michelle heb ik het uiteindelijk redelijk kunnen begrijpen. Zij heeft Sanne en mij meerdere malen geholpen met het werken en begrijpen van Contentful. Zij heeft voornamelijk de queries geschreven voor de page.server.js in ons project. Contentful was een nieuwe manier van werken voornamelijk serverside, dit was voor mij heel erg lastig te begrijpen. Ik heb dan ook erg geluk gehad dat Michelle open stond om telkens te helpen tijdens het project.
 
 ## Standups
