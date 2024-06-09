@@ -117,8 +117,10 @@ De filter component (die ik heb gemaakt) ziet er als volgt uit. Ik exporteer de 
 </section>
 ```
 
-### Contentful (eventuele knelpunt)
-Contentful was voor mij nieuw en ik moest hier dus nog even mee inkomen. Met behulp van Michelle heb ik het uiteindelijk redelijk kunnen begrijpen. Zij heeft Sanne en mij meerdere malen geholpen met het werken en begrijpen van Contentful. Zij heeft voornamelijk de queries geschreven voor de page.server.js in ons project. Contentful was een nieuwe manier van werken voornamelijk serverside, dit was voor mij heel erg lastig te begrijpen. Ik heb dan ook erg geluk gehad dat Michelle open stond om telkens te helpen tijdens het project.
+### Contentful knelpunten
+Contentful was een knelpunt in dit team, omdat ik er niet eerder mee gewerkt had was het ook moeilijk om snel mijn draai te vinden in dit team. Ik snapte het schrijven van de query niet en ik was niet de enige. Sanne was ook nieuw in dit project en zij had ook nog niet eerder gewerkt met contentful. Ik heb dit bespreekbaar gemaakt met Michelle dat Sanne en ik moeite hebben met de nieuwe werkwijze van contentful. Zij heeft ons hierin begeleid, echter snapte we het nog steeds niet altijd even goed tijdens het bouwen van onze website.
+
+Halverwege het semester kwam Michelle erachter dat er een betere manier was om te werken met contentful in combinatie met sveltekit. Dit betekende helaas dat de codebase als het ware gereset werd. Dit zorgde ervoor dat we eigenlijk weer begonnen vanaf 0. We hadden daardoor geen pagina's meer en ik had kort geleden nog een pull request gedaan naar de release candidate branch. Doordat we een nieuwe manier van werken gingen toepassen in onze codebase, was er een nieuwe logica toegepast die Sanne en ik opnieuw moesten leren. Dit was voor ons een enorme setback en het werkend heel erg demotiverend. We liepen erg lang vast vanwege de nieuwe werkwijze want Michelle had deze eigenlijk nog niet zo goed onder de knie. Hierdoor waren we heel veel tijd kwijt geraakt.
 
 ## Standups
 ### 15-04-2024
