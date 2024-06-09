@@ -1,16 +1,124 @@
 Op deze pagina houd ik mijn eigen documentatie van mijn eigen werk bij van Wogo. Wogo is het teamopdracht waar ik samen werk met Michelle en Sanne.
 
+## Analysefase
+Op de dag van Maandag 15 April hebben we een start gemaakt aan het project van de opdrachtgever Wogo. Michelle is hier al voorheen mee bezig geweest. Michelle heeft de nieuwkomers (Sanne & Trisjan) een kleine briefing gegeven over het bedrijf Wogo. Zij gaf ons een rondleiding in de repository en liet ons haar code zien die ze tot nu geschreven had. Michelle gaf ons daarna een rondleiding in het projectboard en liet alle taken zien. Sanne kwam al snel met een aanbeveling om 2 taken te combineren naar 1 taak omdat ze overeen komen en nog steeds klein genoeg zijn als ze samen 1 taak worden.
+
+### Doelstelling project
+Doelstellingen van het project.
+Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies. Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties.
+
+De website wordt voorzien met diverse pagina's, waaronder een Homepage, Ticketpagina's, en een Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand". Daarnaast komt er een How-it-works pagina, een pagina voor Groepsuitjes met een contactformulier, en secties voor About, Blog, Giftcard, een Reserveringssysteem en een Betalingssysteem. 
+
 ## Ontwerpfase
 ### Lofi schets(en)
+Ik heb voor de ticket overview page lofi schetsen gemaakt van de pagina en van de cards
+
+Hieronder is de lofi schets te zien van de pagina.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/d5d57685-5392-4389-ac99-b684ef2a4d8a)
+
+Hieronder zijn de lofi schetsen te zien van de variaties van de kaarten die ik bedacht heb.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/08eb7463-7e80-41c7-9d50-12ac31ea2723)
+
+Hieronder zijn de lofi schetsen te zien van de variaties van de filter dropdown die ik gemaakt hebt.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/88ea1ba0-226a-495b-8bac-8a6aecee1d11)
+
 
 ### HiFi schets(en)
+Nadat ik mijn lofi schetsen heb gemaakt heb ik feedback gevraagd aan mijn teamgenoten.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/3cb8327a-66e1-4d2b-9c10-98473bd7320b)
+
+Ik kreeg feedback van Sanne op mijn card designs
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/832a7204-63c8-4455-a682-e6abd958bc4c)
+
+Na de feedback van sanne ben ik begonnen met het maken van een hifi schets en heb ik haar punten daarin meegenomen.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/b1becfd8-1759-438e-8efa-ed3481105008)
+
+Na de feedback sessie met Berat heb ik mijn hifi versie nog een keer aangepast en dat is er zo uit komen te zien.
+
+![image](https://github.com/Trisjan/Freago/assets/74552944/34fe5c2d-0d7e-4ca7-9e5a-3fa39824f60e)
 
 ## Bouwfase
 ### Filter
 
 ### Dynamische data
+Ik heb op mijn pagina een 2 componenten gebruikt waarvan ik één component zelf heb gebouwd. Deze componenten zijn ook dynamisch dus daar moet je data aan meegeven. Dat heb ik op de volgende manier gedaan.
+
+Ik importeer de componenten (filter en ticketcard) vanuit de $lib/index en exporteer cities en itemCollection die ik vanuit de server meegeef aan de pages. De cities en itemCollection bevatten data. Bij het gebruiken van de componenten gebruik ik geef ik de de values van cities en itemCollection mee aan de componenten zodat deze ingeladen worden met de componenten.
+```svelte
+<script>
+  import { Filter, TicketCard } from '$lib/index'
+  export let itemCollection
+  export let cities
+</script>
+
+<section>
+  <section>
+    <h1>Tickets</h1>
+    <Filter {cities} />
+  </section>
+
+  <section>
+    <TicketCard {itemCollection} />
+  </section>
+</section>
+```
+
+De filter component (die ik heb gemaakt) ziet er als volgt uit. Ik exporteer de cities die ik dus meegeef aan het component. Doordat ik de cities meegeef loop ik de values in de form met een for each loop zodat ik voor elke waarde een value in de dropdown heb. Met elke waarde wil ik kunnen filteren dus ik zet een function op de form op de submit. De function is de applyfilter function die ik boven aan de page in de script heb geshreven. de applyfilter function haalt de value uit de form op, dit is nu een parameter en deze zet hij dan in de url. Op basis van de url wordt er dan server side een nieuwe aanvraag gedaan met de cards die overeenkomen met de value in de url. Deze cards krijg je dan terug in de ticketoverview page.
+
+```svelte
+<script>
+  import { page } from '$app/stores'
+  import { onMount } from 'svelte'
+
+  let filter = []
+  export let cities
+
+  onMount(() => {
+    const urlSearchParams = new URLSearchParams($page.url.search)
+    filter = urlSearchParams.getAll('locatie') || []
+  })
+
+  function applyFilter() {
+    return function (event) {
+      event.preventDefault()
+      const formData = new FormData(event.target)
+      const locatie = formData.get('locatie')
+      const url = new URL(window.location)
+
+      if (locatie) {
+        url.searchParams.set('locatie', locatie)
+      } else {
+        url.searchParams.delete('locatie')
+      }
+
+      window.location = url
+    }
+  }
+</script>
+
+<section>
+  <form on:submit={applyFilter()}>
+    <select name="locatie" id="locatie-select" tabindex="0">
+      <option value="" selected={!filter}>Alle locaties</option>
+      {#each cities as city}
+        <option value={city} selected={filter === city}>
+          {city}
+        </option>
+      {/each}
+    </select>
+    <button type="submit">Pas filter toe</button>
+  </form>
+</section>
+```
 
 ### Contentful
+Contentful was voor mij nieuw en ik moest hier dus nog even mee inkomen. Met behulp van Michelle heb ik het uiteindelijk redelijk kunnen begrijpen. Zij heeft Sanne en mij meerdere malen geholpen met het werken en begrijpen van Contentful. Zij heeft voornamelijk de queries geschreven voor de page.server.js in ons project. Contentful was een nieuwe manier van werken voornamelijk serverside, dit was voor mij heel erg lastig te begrijpen. Ik heb dan ook erg geluk gehad dat Michelle open stond om telkens te helpen tijdens het project.
 
 ## Standups
 ### 15-04-2024
