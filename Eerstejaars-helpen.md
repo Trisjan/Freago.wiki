@@ -41,4 +41,7 @@ Lemuel en zijn team hebben tijdens een pull request per ongeluk de main gemerged
 De revert is de meest logische optie bij het terug halen van een oude commit, echter werkte dit niet en kreeg hij een foutmelding wanneer hij terug wilde gaan naar deze commit. Deze optie viel dus al weg
 
 ### Create branch from commit
-Ik heb dus vanuit zijn laptop lokaal een nieuwe branch aangemaakt met de changes van de oude commit.
+Ik heb dus vanuit zijn laptop lokaal een nieuwe branch aangemaakt met de changes van de oude commit. De teamgenoot van Lemuel zei dat de code in de branch er nu goed uit zag, we hebben samen elke file nagekeken en hij zei me dat het er goed uit zag. Toen hebben we de branch gepublished en daarna maakte we een pull request aan. Bij het aanmaken van de pull request zei github dat er geen nieuwe veranderingen zijn. Ik snapte er niks van dus heb dit proces nogmaals verricht en heb in elk bestand waarvan hij de code wou een comment gezet zodat hij een change kon herkennen. Uiteindelijk herkende hij dit maar bij het mergen was de code als nog niet mee gegaan naar de main. Dus het probleem was nog steeds niet opgelost.
+
+### Copy paste werk (de lelijke manier)
+Uiteindelijk heb ik de lelijkste manier gekozen om hem uit de brand te helpen met het probleem. Ik deed een checkout naar de commit met de code die hij wou, vervolgens kopieerde ik alle files van de repo naar zijn bureaublad. Vervolgens ging ik terug naar de nieuwste versie van de main. Ik sleepte alle bestanden zijn directory in en heb dit toen gepusht naar github. Dit werkte en hij had alle code terug.
