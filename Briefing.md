@@ -3,6 +3,33 @@ Op de dag van 17 April heb ik een briefing gehad van de opdrachtgever Freago.
 # Debriefing
 Het bedrijf waarvoor ik een opdracht zal uitvoeren heet Freago.
 
+## Vragen
+Om de debriefing voorbereid in te gaan heb ik een aantal vragen opgesteld:
+
+#### Contactgegevens
+- Wat is de naam van je bedrijf?
+- Wat zijn je contactgegevens?
+- Wat is je volledige naam?
+
+#### Achtergrondinformatie
+- Wat voor diensten biedt jouw bedrijf aan?
+- Wat is het doel van je bedrijf?
+
+#### Opdrachtomschrijving
+- Wat verwachten jullie van mij?
+
+#### Aanleiding
+- Hoe is de samenwerking tot stand gekomen?
+
+#### Doelstelling
+- Wat is het doel wat jullie willen bereiken met behulp van mijn expertise?
+
+#### Gebruikers van het eindresultaat
+- Wie zijn voornamelijk de gebruikers van het eindresultaat?
+
+#### Relatie met andere projecten
+- Heeft dit bedrijf nog een connectie met andere bedrijven/projecten?
+
 ## Contactgegevens
 - Bedrijf: Freago
 - Contactpersoon: Revo Wahjudi - REVOWAHJUDI@GMAIL.COM
