@@ -54,6 +54,10 @@ Ik heb Badr benaderd via teams met de vraag of hij een bron of website voor mij 
 
 Badr heeft mij een aantal bronnen opgestuurd voor het bouwen van de filter. Dit heeft mij geholpen bij het bouwen van de filter. Door deze bronnen heb ik de logica geanalyseerd.
 
+Nadat het me gelukt is stuur ik Badr nog een berichtje van mijn succes.
+
+<img src="https://github.com/user-attachments/assets/7d99b25b-37e5-442a-8551-2217c74df087" width="50%">
+
 ### Dynamische data
 Ik heb op mijn pagina een 2 componenten gebruikt waarvan ik één component zelf heb gebouwd. Deze componenten zijn ook dynamisch dus daar moet je data aan meegeven. Dat heb ik op de volgende manier gedaan.
 
