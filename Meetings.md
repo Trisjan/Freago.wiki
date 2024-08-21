@@ -10,15 +10,21 @@ Bij de tweede meeting heb ik mijn ontwerpen laten zien aan Revo! Ik liet hem de 
 ## 06-05
 Tijdens de derde meeting liet ik de eerste pagina zien. Deze pagina was de home pagina. Revo liet me bij de eerste meeting de landingspage van Douwe Egberts zien. Hij was geinspireerd door hun website en wilde iets soortgelijks. Hij had ook een schets gemaakt tijdens deze meeting. Het kwam erop neer dat hij 3 tegels wilde op de homepagina waarbij de gebruiker de optie had om een samenwerking met Freago aan te vragen, werk te verkrijgen via freago als ZZP'er en de over ons pagina. Hij wilde de focus hierop leggen dus daarom wilde hij deze 3 tegels op de landingspage. Hij was tevreden met de pagina. Echter wilde hij geen kleur voor de tegels. Ik besloot hierop een suggestie te maken om de tegels dan wit te maken en dan de tegel paars te maken wanneer je erover heen hovert om zo de kleur van de huisstijl terug te laten komen in de home page. Ook wilde hij een animatie. Dit ga ik dus doen en neem ik mee voor de komende meeting met Revo. 
 
+**NIEWE ISSUE**
+
 Voor de feedback van een animatie op de homepage heb ik een issue aangemaakt en die is [hier](https://github.com/Trisjan/Freago/issues/39) te vinden.
 
 ## 13-05
 Tijdens de meeting heb ik de Werk met ons page laten zien. Ik heb de werkende form laten zien waarbij de data wordt opgestuurd naar de email. Dit was een workaround voor het kunnen inplannen of in contact komen met de eigenaren. Ze wouden eerst een inlog systeem waarbij je als bedrijf een bericht kon sturen. Omdat ik geen backend schrijf heb ik een idee hierop bedacht. Ik heb als oplossing bedacht om een form ervoor in te zetten zodat je een intake als bedrijf kan inplannen bij de eigenaren. Zij kunnen dit bedrijf hierna dan toevoegen aan de website en de data van hun beheren. Zij vonden dit een goed idee voor nu. Verder vonden ze het qua styling er goed uit zien en willen ze in de toekomst misschien iets van animaties zien op de website. Dit is voor hun geen must maar het zou wel fijn zijn. Dit heb ik dan ook voor mezelf opgeschreven en zou ik eventueel kunnen meenemen naar volgende sprints als hier tijd voor is. 
 
+**NIEWE ISSUE**
+
 Voor de feedback van een animatie heb ik een issue voor ingeschoten en deze is [hier](https://github.com/Trisjan/Freago/issues/40) te vinden.
 
 ## 20-05
 Tijdens de meeting heb ik de "Ik zoek werk" pagina laten zien. Hierin heb ik de cards van de bedrijven laten zien en de informatie hierbij vertoond. Ik heb ze verteld dat ik gebruik heb gemaakt van cards met een foto zodat je in één oogopslag direct ziet welk bedrijf het is en hun logo ziet. Volgens hen vonden zij dat ik de juiste informatie heb vertoond op de kaarten en dat het ook logisch is. Het is simpel en niet druk, precies wat ze zochten. Ze wouden de kaarten van het bedrijf niet overstromen met informatie over het bedrijf dus ze vonden het een goede keuze om de locatie, uurloon, functie en een kleine beschrijving van de functie erbij te doen. Als ZZP'er lijkt mij dat de belangrijkste informatie wat je zou willen lezen op een overzichtspagina. Hier waren zij het mee eens. Echter willen ze graag dat ik nog een manier kan bedenken om ook de tijden van de dienst(en) erbij te kunnen zetten. Zij vonden dit van belang omdat je als werknemer wilt kunnen inplannen wanneer je de werkzaamheden gaat uitvoeren.
+
+**NIEWE ISSUE**
 
 Voor de feedback van de tijden en diensten heb ik een issue aangemaakt en die is [hier](https://github.com/Trisjan/Freago/issues/41) te vinden.
 
