@@ -58,6 +58,10 @@ Badr heeft mij een aantal bronnen opgestuurd voor het bouwen van de filter. Dit 
 - Een video over een PE form [link](https://www.youtube.com/watch?v=jXtzWMhdI2U&t=297s)
 - Een blog die uitleg geeft en in stappen laat zien hoe die een filter PE heeft gemaakt [link](https://geoffrich.net/posts/marvel-filter-state/)
 
+De derde link kwam goed van pas met hoe je een form PE kan maken, deze heb ik gebruikt bij het maken van de form voor Freago. Dit is [hier](https://github.com/Trisjan/Freago/wiki/3.-Bouwen#form-progressively-enhanced) terug te lezen hoe ik het heb gedaan.
+
+Verder heb ik zelf gekeken naar de links en vervolgens naar [Badr zijn code](https://github.com/iBadr49/visual-thinking/commit/d5b4a10f7e3a5d4ffd8810d3ffb48f5927bca27a). Ik heb ook ChatGPT om hulp gevraagd voor de logica om deze te begrijpen en heb vervolgens mbv Badr en ChatGPT de filter kunnen implementeren in het WOGO project. [Hieronder](https://github.com/Trisjan/Freago/wiki/WOGO#dynamische-data) leg ik uit hoe ik dat gedaan heb
+
 Nadat het me gelukt is stuur ik Badr nog een berichtje van mijn succes.
 
 <img src="https://github.com/user-attachments/assets/7d99b25b-37e5-442a-8551-2217c74df087" width="50%">
