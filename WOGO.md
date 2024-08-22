@@ -52,7 +52,11 @@ Ik heb Badr benaderd via teams met de vraag of hij een bron of website voor mij 
 
 ![Badr teams](https://github.com/user-attachments/assets/38bd8ccf-d55e-4a45-a023-7f929f17a5d7)
 
-Badr heeft mij een aantal bronnen opgestuurd voor het bouwen van de filter. Dit heeft mij geholpen bij het bouwen van de filter. Door deze bronnen heb ik de logica geanalyseerd.
+Badr heeft mij een aantal bronnen opgestuurd voor het bouwen van de filter. Dit heeft mij geholpen bij het bouwen van de filter. Door deze bronnen heb ik de logica geanalyseerd. HIj stuurde me het volgende:
+- Sveltekit documentatie van forms actions [link](https://kit.svelte.dev/docs/form-actions)
+- Een video over forms actions [link](https://www.youtube.com/watch?v=52nXUwQWeKI)
+- Een video over een PE form [link](https://www.youtube.com/watch?v=jXtzWMhdI2U&t=297s)
+- Een blog die uitleg geeft en in stappen laat zien hoe die een filter PE heeft gemaakt [link](https://geoffrich.net/posts/marvel-filter-state/)
 
 Nadat het me gelukt is stuur ik Badr nog een berichtje van mijn succes.
 
