@@ -1,5 +1,10 @@
 Ik heb me aangemeld voor de JavaScript boekenclub omdat ik merk dat ik nog vaak worstel met JavaScript. Ik ervaar dat ik bepaalde concepten nog niet volledig begrijp en dat mijn vaardigheden in dit gebied nog niet op het gewenste niveau zijn. Daarom wil ik graag meer leren en mijn kennis verbeteren door deel te nemen aan deze boekenclub.
 
+Ik volg zelf ook al een Javascript course van Codecademy, hier heb ik al wat geleerd en misschien kan ik dus ook helpen met het uitleggen van bepaalde concepten tijden de boekenclub naar leden.
+
+<img src="https://github.com/user-attachments/assets/305d8218-edf9-454e-9ad2-1bc00c71af35" width="70%">
+
+
 ## Week 0
 ### 13/05
 David heeft een bericht gestuurd in de FDND Agency teams chat dat hij een Javascript boekenclub wil beginnen. Hij wil het boek "You Don't Know JS Yet: Get Started" van Kyle Simpson gaan lezen en bespreken. Ik ben zelf nog niet goed genoeg in Javascript en denk eraan om lid te worden van de club. Deze kennis kan ik goed gebruiken en als David me hiermee kan helpen door het samen te leren, is dat een mooie bonus.
